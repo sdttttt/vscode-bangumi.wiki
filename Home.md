@@ -25,6 +25,8 @@ Oh! 真亏你能发现这里呢...
 
  (。・∀・)ノ 感谢你的下载!
 
+![](https://gitee.com/sdttttt/images/raw/master//b8e29f1bc8753483a0d8a55ec4aa9dab.jpg)
+
 ## 2020-6-7
 
 今天插件的安装量到了200以上! 虽然不多,但是只要有人还在使用, 我就很开心啦!✔
