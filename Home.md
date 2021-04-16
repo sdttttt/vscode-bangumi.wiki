@@ -1,11 +1,42 @@
 Oh! 真亏你能发现这里呢... 
 
+### 2021-4-16
+
+这个是近15天bangumiOpen的功能使用次数.
+
+reminder: 4208
+bangumi: 24
+week: 192
+
+emmm...居然有人用番剧索引, 好开心! 我自己都不怎么用这个功能www
+
+## 2020-8-21
+
+成功和**goof off**的开发者达成共识!现在本扩展已经加入**goof off extension pack**!
+
+![](https://imgkr2.cn-bj.ufileos.com/be52ce85-eb3a-4298-a611-ec515d1a21fb.jpg?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=Jb4myx5u8WFT%252FzSvmS98r7P6g0U%253D&Expires=1598070502)
+
+
+## 2020-7-18
+
+250的安装量到今日.已经很长时间没有更新了.想这就这么鸽了吧2333
+
+![](https://imgkr2.cn-bj.ufileos.com/9882feb8-70c5-4b1b-b0d6-bb79da7a4f49.png?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=jpEBxPMWUfqVd2UMkgzv%252FjYobrE%253D&Expires=1598070284)
+
+## 2020-6-7
+
+今天插件的安装量到了200以上! 虽然不多, 但是只要有人还在使用, 我就很开心啦!✔
+
+![](https://imgkr2.cn-bj.ufileos.com/1d2b2d6e-3115-45fc-8aa0-4e18d27d8237.gif?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=TcoeJKYGpMQ%252FWv8n4On5LJN23uQ%253D&Expires=1598070579)
+
+
+
 ## 2020-3-10
 
 2019年, 年末的时候, 朋友和我提起:
-"工作的时候能知道番剧有没有更新就好了."
+"工作的时候能追番就好了."
 
-就这样 `BangumiOpen` 诞生了.
+就这样 `BangumiOpen` 诞生了. (好吧, 在vscode上看视频俺真不会整.)
 
 写这个插件的时候, 我曾一度的怀疑, 
 **"它是不是真的被需要的?"**
@@ -27,20 +58,3 @@ Oh! 真亏你能发现这里呢...
 
 ![](https://gitee.com/sdttttt/images/raw/master//b8e29f1bc8753483a0d8a55ec4aa9dab.jpg)
 
-## 2020-6-7
-
-今天插件的安装量到了200以上! 虽然不多,但是只要有人还在使用, 我就很开心啦!✔
-
-![](https://imgkr2.cn-bj.ufileos.com/1d2b2d6e-3115-45fc-8aa0-4e18d27d8237.gif?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=TcoeJKYGpMQ%252FWv8n4On5LJN23uQ%253D&Expires=1598070579)
-
-## 2020-7-18
-
-250的安装量到今日.已经很长时间没有更新了.想这就这么鸽了吧2333
-
-![](https://imgkr2.cn-bj.ufileos.com/9882feb8-70c5-4b1b-b0d6-bb79da7a4f49.png?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=jpEBxPMWUfqVd2UMkgzv%252FjYobrE%253D&Expires=1598070284)
-
-## 2020-8-21
-
-成功和**goof off**的开发者达成共识!现在本扩展已经加入**goof off extension pack**!
-
-![](https://imgkr2.cn-bj.ufileos.com/be52ce85-eb3a-4298-a611-ec515d1a21fb.jpg?UCloudPublicKey=TOKEN_8d8b72be-579a-4e83-bfd0-5f6ce1546f13&Signature=Jb4myx5u8WFT%252FzSvmS98r7P6g0U%253D&Expires=1598070502)
