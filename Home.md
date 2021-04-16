@@ -5,7 +5,9 @@ Oh! 真亏你能发现这里呢...
 这个是近15天bangumiOpen的功能使用次数.
 
 reminder: 4208
+
 bangumi: 24
+
 week: 192
 
 emmm...居然有人用番剧索引, 好开心! 我自己都不怎么用这个功能www
